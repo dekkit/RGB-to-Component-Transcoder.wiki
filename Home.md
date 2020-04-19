@@ -8,6 +8,7 @@ New versions (including readme) here
 https://github.com/dekkit/RGB-to-Component-Transcoder
 
 _**Version 1**_
+
 **Schematic**
 https://github.com/dekkit/RGB-to-Component-Transcoder/blob/master/RGB2Component_Dek_v1.00.png
 
@@ -15,6 +16,6 @@ https://github.com/dekkit/RGB-to-Component-Transcoder/blob/master/RGB2Component_
 https://github.com/dekkit/RGB-to-Component-Transcoder/blob/master/RGB2Component_Dek_PCB_Visual_v1.00.png
 
 
-**PCB Files **
+**PCB Files**
 
 _Coming soon but feel free to check https://easyeda.com/dekkit/projects_
