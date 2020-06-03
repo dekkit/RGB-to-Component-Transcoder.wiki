@@ -6,8 +6,12 @@ This schematic does not do any upscaling and was designed to support old CRT TVs
 
 Acknowledgements to Ace, Zebidee and all variations available on the web that were used as an input to this. Also to retroRGB for most useful resources/info on LM1881 and THS7374 IC.
 
-New versions (including readme) here:
+New versions (including readme, schematic, exported pcb gerber manufacturing files etc) can be found here:
 https://github.com/dekkit/RGB-to-Component-Transcoder?files=1
 
-If you want to print a PCB or custom it further see:
+Alternatively, if you want to print a PCB directly from authoring tool EasyEDA (or custom it further see:
 https://easyeda.com/dekkit/rgb-to-component-transcoder)
+
+
+Join the discussion at
+https://www.aussiearcade.com/forum/arcade/arcade-technical-and-repair-questions/monitor-and-chassis-repair-help/99015-pc-rgb-to-component-converter-tv-hack
